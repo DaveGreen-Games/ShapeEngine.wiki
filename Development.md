@@ -1,1 +1,0 @@
-This is the roadmap of Shape Engine.
